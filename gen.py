@@ -37,7 +37,7 @@ def build(name):
         pair(t, "Uptime", "4 years, 6 months, 21 days"),
         pair(t, "Host", "Zürich, Switzerland"),
         pair(t, "Kernel", "Fullstack Engineer"),
-        pair(t, "IDE", "Neovim, Claude Code"),
+        pair(t, "IDE", "Neovim, Zed, Claude Code"),
         None,
         pair(t, "Lang.Programming", "Python, Rust, TypeScript"),
         pair(t, "Lang.Speaking", "English, Spanish, Russian"),

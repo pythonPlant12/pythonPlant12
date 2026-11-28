@@ -40,7 +40,7 @@
 <text x="330" y="105" xml:space="preserve"><tspan fill="#953800">Uptime: </tspan><tspan fill="#afb8c1">........................... </tspan><tspan fill="#24292f">4 years, 6 months, 21 days</tspan></text>
 <text x="330" y="126" xml:space="preserve"><tspan fill="#953800">Host: </tspan><tspan fill="#afb8c1">.................................... </tspan><tspan fill="#24292f">Zürich, Switzerland</tspan></text>
 <text x="330" y="147" xml:space="preserve"><tspan fill="#953800">Kernel: </tspan><tspan fill="#afb8c1">................................... </tspan><tspan fill="#24292f">Fullstack Engineer</tspan></text>
-<text x="330" y="168" xml:space="preserve"><tspan fill="#953800">IDE: </tspan><tspan fill="#afb8c1">..................................... </tspan><tspan fill="#24292f">Neovim, Claude Code</tspan></text>
+<text x="330" y="168" xml:space="preserve"><tspan fill="#953800">IDE: </tspan><tspan fill="#afb8c1">................................ </tspan><tspan fill="#24292f">Neovim, Zed, Claude Code</tspan></text>
 <text x="330" y="210" xml:space="preserve"><tspan fill="#953800">Lang.Programming: </tspan><tspan fill="#afb8c1">................... </tspan><tspan fill="#24292f">Python, Rust, TypeScript</tspan></text>
 <text x="330" y="231" xml:space="preserve"><tspan fill="#953800">Lang.Speaking: </tspan><tspan fill="#afb8c1">..................... </tspan><tspan fill="#24292f">English, Spanish, Russian</tspan></text>
 <text x="330" y="252" xml:space="preserve"><tspan fill="#953800">Framework.Frontend: </tspan><tspan fill="#afb8c1">........... </tspan><tspan fill="#24292f">Vue 3, Nuxt, Angular, Tailwind</tspan></text>
